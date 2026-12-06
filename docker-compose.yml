@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    volumes:
+      - ./backend/uploads:/app/backend/uploads
+    restart: unless-stopped
+
+  # Optional production MongoDB & Redis profiles (activate via --profile prod)
+  mongodb:
+    image: mongo:7
+    profiles: ["prod"]
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  redis:
+    image: redis:7-alpine
+    profiles: ["prod"]
+    ports:
+      - "6379:6379"
+
+volumes:
+  mongo_data:

@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2E7D32">
+  <meta name="description" content="Uzhavan Link — India's AI-Powered Voice-First Agricultural Operating System connecting farmers directly to buyers in 12 Indian languages.">
+  <title>உழவன் Link — Nature AgriOS</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kavivanar&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body data-tod="morning">
+  <!-- Ambient swaying nature leaves -->
+  <div class="floating-leaf" style="top:14%;left:4%" aria-hidden="true">
+    <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><path d="M19 4C11 4 5 10 5 18c8 0 14-6 14-14Z"/></svg>
+  </div>
+  <div class="floating-leaf" style="bottom:18%;right:4%;animation-delay:-5s" aria-hidden="true">
+    <svg width="54" height="54" viewBox="0 0 24 24" fill="currentColor"><path d="M19 4C11 4 5 10 5 18c8 0 14-6 14-14Z"/></svg>
+  </div>
+
+  <!-- 1. INTRO: PURE WHITE -> WATER DROPLET -> RIPPLE -> SEED -> ROOTS -> LEAF -> உழவன் Link -->
+  <div id="intro-splash" role="status" aria-label="Loading உழவன் Link">
+    <div class="intro-sunlight" aria-hidden="true"></div>
+    <div class="intro-stage">
+      <div class="intro-particles" aria-hidden="true">
+        <span style="left:26%;top:56%;animation-delay:1.5s"></span>
+        <span style="left:72%;top:50%;animation-delay:1.75s"></span>
+        <span style="left:42%;top:30%;animation-delay:1.95s"></span>
+        <span style="left:60%;top:32%;animation-delay:2.15s"></span>
+        <span style="left:36%;top:72%;animation-delay:2.3s"></span>
+      </div>
+      <svg class="intro-svg" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="introLeafA" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#81C784"/>
+            <stop offset="100%" stop-color="#2E7D32"/>
+          </linearGradient>
+          <linearGradient id="introLeafB" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#A5D6A7"/>
+            <stop offset="100%" stop-color="#43A047"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Water Droplet Falling -->
+        <path class="water-drop" d="M100 108C100 108 107 118 107 123a7 7 0 1 1-14 0c0-5 7-15 7-15Z" fill="#29B6F6"/>
+        <!-- Tiny Concentric Water Ripple -->
+        <ellipse class="water-ripple" cx="100" cy="132" rx="22" ry="7" stroke="#29B6F6" stroke-width="2.2"/>
+
+        <!-- Tiny Roots & Tender Green Leaves in Gentle Wind -->
+        <path class="intro-root" pathLength="1" d="M100 130 C100 144, 96 156, 101 168 C102 174, 99 178, 100 184" stroke="#81C784" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="intro-root" pathLength="1" d="M100 148 C93 153, 89 158, 86 164" stroke="#A5D6A7" stroke-width="1.8" stroke-linecap="round"/>
+
+        <g class="intro-leaf-wind">
+          <path class="intro-stem" pathLength="1" d="M100 124 C100 104, 100 88, 100 66" stroke="#2E7D32" stroke-width="4.2" stroke-linecap="round"/>
+          <path class="intro-leaf-l" d="M100 92 C76 88, 62 70, 66 52 C84 52, 98 68, 100 92 Z" fill="url(#introLeafA)"/>
+          <path class="intro-leaf-r" d="M100 84 C126 78, 142 56, 136 38 C116 40, 102 58, 100 84 Z" fill="url(#introLeafB)"/>
+        </g>
+
+        <!-- Small Seed Appears & Slowly Opens -->
+        <g class="seed-group">
+          <path class="seed-half-l" d="M100 112 C90 114, 88 130, 100 134 Z" fill="#43A047"/>
+          <path class="seed-half-r" d="M100 112 C110 114, 112 130, 100 134 Z" fill="#2E7D32"/>
+        </g>
+      </svg>
+    </div>
+    <div class="intro-logo-lockup">
+      <span class="ta-word">உழவன்</span>
+      <span class="en-word">Link</span>
+    </div>
+    <p class="intro-sub">Growth · Life · Nature · Future</p>
+  </div>
+
+  <!-- 2. 12-LANGUAGE ONBOARDING GATE -->
+  <div id="lang-gate" class="hide">
+    <div class="lang-gate-card">
+      <span class="pill">12 Indian Languages · Voice-First Nature OS</span>
+      <h2 style="font-size:26px;margin-top:12px;color:var(--primary)">நீங்கள் எந்த மொழியில் தொடர விரும்புகிறீர்கள்?</h2>
+      <p class="m" style="margin-top:6px">Choose your native language — every screen and Thulir AI voice updates instantly.</p>
+      <div class="lang-grid" id="lang-gate-grid"></div>
+    </div>
+  </div>
+
+  <!-- 3. ORGANIC AUTHENTICATION EXPERIENCE -->
+  <div id="auth-view" class="hide">
+    <div class="auth-shell">
+      <div class="auth-story">
+        <div class="row sp wrap" style="margin-bottom:14px">
+          <div class="brand">
+            <span class="brand-mark" id="auth-logo-mark"></span>
+            <span data-t="brand">Uzhavan Link</span>
+          </div>
+          <select class="qi" id="auth-lang-sel" style="width:155px;padding:6px 10px;font-size:12px" aria-label="Choose Language" onchange="selectLanguage(this.value)"></select>
+        </div>
+        <div id="auth-art-slot"></div>
+        <h2 style="font-size:26px;margin-top:16px;line-height:1.2" data-t="auth_hl">Where every harvest meets its true worth.</h2>
+        <p class="m" style="margin-top:8px" data-t="auth_sub">Live Open-Meteo sky care, voice-first crop listings, leaf health vision, and fair direct buyer trust.</p>
+      </div>
+
+      <div class="auth-card">
+        <div class="seg" role="tablist" aria-label="Authentication Method">
+          <button class="on" id="tab-jwt-login" onclick="setAuthTab('login')" data-t="btn_login">Log In</button>
+          <button id="tab-jwt-reg" onclick="setAuthTab('register')" data-t="btn_signup">Sign Up</button>
+          <button id="tab-fb-otp" onclick="setAuthTab('firebase')" data-t="btn_otp">Phone OTP</button>
+        </div>
+
+        <form id="auth-form" style="margin-top:16px;display:grid;gap:12px" onsubmit="return handleAuthSubmit(event)">
+          <div id="reg-fields" class="hide" style="display:grid;gap:10px">
+            <div class="seg" id="role-seg">
+              <button type="button" class="on" data-role="farmer" onclick="pickRole('farmer')">Farmer</button>
+              <button type="button" data-role="buyer" onclick="pickRole('buyer')">Buyer</button>
+            </div>
+            <div><label class="m" for="auth-name">Full Name</label><input class="qi" id="auth-name" placeholder="Muthuvel Palanisamy"></div>
+            <div class="grid-2" style="gap:10px">
+              <div><label class="m" for="auth-district">Village / District</label><input class="qi" id="auth-district" value="Coimbatore"></div>
+              <div><label class="m" for="auth-email">Email (optional)</label><input class="qi" id="auth-email" type="email" placeholder="farmer@uzhavan.in"></div>
+            </div>
+          </div>
+
+          <div>
+            <label class="m" for="auth-phone">Mobile Number</label>
+            <div class="row" style="gap:8px">
+              <select class="qi" id="auth-cc" style="width:112px;flex-shrink:0;white-space:nowrap" aria-label="Country Code">
+                <option value="+91">+91 (IN)</option>
+                <option value="+1">+1 (US)</option>
+                <option value="+44">+44 (UK)</option>
+              </select>
+              <input class="qi" id="auth-phone" inputmode="numeric" maxlength="10" placeholder="9876543210" required>
+            </div>
+          </div>
+
+          <div>
+            <label class="m" for="auth-pass">Password</label>
+            <input class="qi" id="auth-pass" type="password" placeholder="••••••••" required>
+          </div>
+
+          <label class="row" style="font-size:13px;cursor:pointer">
+            <input type="checkbox" id="auth-remember" checked style="accent-color:var(--primary)"> Keep me signed in
+          </label>
+
+          <p id="auth-msg" class="m" role="alert" style="min-height:18px;color:var(--error)"></p>
+          <button type="submit" class="btn full" id="auth-submit-btn" data-t="btn_login">Log In</button>
+          <p class="m" style="text-align:center;font-size:12px">
+            Farmer: <b>9876543210</b> / <b>Farmer@2026</b> · Buyer: <b>9876500001</b> / <b>Buyer@2026</b> · Admin: <b>9876599999</b> / <b>Admin@2026</b>
+          </p>
+        </form>
+
+        <div id="firebase-form" class="hide" style="margin-top:16px;display:grid;gap:12px">
+          <div class="card" style="background:var(--soft);box-shadow:none;padding:14px">
+            <b style="font-size:13px">Firebase Real SMS Phone Authentication</b>
+            <p class="m" id="fb-status-text" style="margin-top:4px;font-size:12px">Checking Firebase configuration...</p>
+          </div>
+          <div>
+            <label class="m" for="fb-phone">Mobile Number for Real OTP</label>
+            <div class="row" style="gap:8px">
+              <select class="qi" id="fb-cc" style="width:112px;flex-shrink:0;white-space:nowrap" aria-label="Firebase Country Code">
+                <option value="+91">+91 (IN)</option>
+                <option value="+1">+1 (US)</option>
+                <option value="+44">+44 (UK)</option>
+              </select>
+              <input class="qi" id="fb-phone" inputmode="numeric" maxlength="10" placeholder="9876543210">
+            </div>
+          </div>
+          <div id="recaptcha-container"></div>
+          <button type="button" class="btn full" id="fb-send-btn" onclick="sendFirebaseOtp()">Send Real OTP</button>
+          <div id="fb-otp-step" class="hide" style="display:grid;gap:8px">
+            <label class="m" for="fb-otp-code">Enter 6-Digit SMS OTP</label>
+            <input class="qi" id="fb-otp-code" inputmode="numeric" maxlength="6" placeholder="123456">
+            <div class="row" style="gap:8px">
+              <button type="button" class="btn" style="flex:1" onclick="verifyFirebaseOtp()">Verify & Enter</button>
+              <button type="button" class="btn alt sm" onclick="sendFirebaseOtp()">Resend OTP</button>
+            </div>
+          </div>
+          <p id="fb-err" class="m" role="alert" style="min-height:18px;color:var(--error)"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. LIVING NATURE OS SHELL -->
+  <div id="app-shell" class="hide">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" id="top-logo-mark"></span>
+        <span data-t="brand">Uzhavan Link</span>
+      </div>
+
+      <div class="search-wrap">
+        <span class="s-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </span>
+        <input id="global-search" type="search" placeholder="Search farmers, crops, schemes, diseases..." aria-label="Global search" oninput="onGlobalSearch(this.value)">
+        <div id="search-pop" class="search-pop hide" role="listbox"></div>
+      </div>
+
+      <div class="row" style="gap:8px">
+        <span class="pill hide" id="offline-pill">Offline Queue: 0</span>
+        <button class="icon-pill" onclick="toggleNotifications()" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span class="badge" id="notif-badge">0</span>
+        </button>
+        <button class="icon-pill" onclick="toggleTheme()" id="theme-btn" aria-label="Toggle dark mode">🌙</button>
+        <select class="icon-pill" id="top-lang-sel" aria-label="Select Language" onchange="selectLanguage(this.value)"></select>
+      </div>
+    </header>
+
+    <div class="workspace-body">
+      <aside class="side-rail" aria-label="Primary Navigation">
+        <button class="nav-pill on" data-nav="home" onclick="navTo('home')"><span class="ic-slot" data-ic="village"></span> <span data-t="nav_home">Farm Home</span></button>
+        <button class="nav-pill" data-nav="market" onclick="navTo('market')"><span class="ic-slot" data-ic="market"></span> <span data-t="nav_market">Marketplace</span></button>
+        <button class="nav-pill" data-nav="orders" onclick="navTo('orders')"><span class="ic-slot" data-ic="truck"></span> <span data-t="nav_orders">Orders & Escrow</span></button>
+        <button class="nav-pill" data-nav="chat" onclick="navTo('chat')"><span class="ic-slot" data-ic="buyer"></span> <span data-t="nav_chat">Farmer ↔ Buyer</span></button>
+        <button class="nav-pill" data-nav="ai" onclick="navTo('ai')"><span class="ic-slot" data-ic="leaf"></span> <span data-t="nav_ai">Thulir AI & Doctor</span></button>
+        <button class="nav-pill" data-nav="map" onclick="navTo('map')"><span class="ic-slot" data-ic="soil"></span> <span data-t="nav_map">Village Map</span></button>
+        <button class="nav-pill" data-nav="profile" onclick="navTo('profile')"><span class="ic-slot" data-ic="farmer"></span> <span data-t="nav_profile">Profile & Settings</span></button>
+        <button class="nav-pill" data-nav="admin" onclick="navTo('admin')"><span class="ic-slot" data-ic="admin"></span> <span data-t="nav_admin">Admin & Audit</span></button>
+      </aside>
+
+      <main class="main-content">
+        <!-- LIVING HOME -->
+        <section id="sec-home" class="page-sec on">
+          <div class="home-sanctuary">
+            <div>
+              <span class="pill" id="dash-role-pill">LIVING FARM SANCTUARY</span>
+              <h2 id="dash-greeting" style="font-size:30px;font-weight:800;letter-spacing:-0.4px;margin-top:8px">Good Morning 🌱</h2>
+              <p id="dash-sub" class="m" style="margin-top:4px;font-size:14px"></p>
+              <div id="weather-summary-chips" class="chips" style="margin-top:12px"></div>
+              <div class="row wrap" style="margin-top:14px;gap:8px">
+                <button class="btn" onclick="openVoiceModal()">🎙️ <span data-t="speak_btn">Speak to List Harvest</span></button>
+                <button class="btn y sm" onclick="openIvrModal()">📞 <span data-t="ivr_btn">1800 IVR Phone</span></button>
+                <button class="btn alt sm" onclick="loadWeather()">↻ <span data-t="sync_btn">Sync Sky</span></button>
+              </div>
+            </div>
+            <div id="weather-sky-slot"></div>
+          </div>
+
+          <div class="card" style="margin-top:16px" id="weather-strip-card">
+            <div class="botanical-loader"><i></i> Syncing live Open-Meteo sky telemetry...</div>
+          </div>
+
+          <div class="grid-3" style="margin-top:16px" id="home-story-trio"></div>
+
+          <div class="card" style="margin-top:16px">
+            <div class="row sp" style="margin-bottom:10px">
+              <b data-t="quick_actions">Farm Rhythm · Quick Actions</b>
+            </div>
+            <div class="grid-4">
+              <button class="btn alt" onclick="openAddProductModal()"><span class="ic-slot" data-ic="leaf"></span> <span data-t="add_harvest">Add Harvest</span></button>
+              <button class="btn alt" onclick="navTo('ai')"><span class="ic-slot" data-ic="sun"></span> <span data-t="scan_leaf">Scan Leaf Health</span></button>
+              <button class="btn alt" onclick="navTo('orders')"><span class="ic-slot" data-ic="truck"></span> <span data-t="track_dispatch">Track Dispatch</span></button>
+              <button class="btn alt" onclick="navTo('chat')"><span class="ic-slot" data-ic="buyer"></span> <span data-t="msg_buyer">Message Buyer</span></button>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top:16px">
+            <div class="card interactive">
+              <div class="row sp">
+                <b data-t="market_trend">Market Trend</b>
+                <button class="btn sm alt" onclick="navTo('ai')">Forecast →</button>
+              </div>
+              <svg id="home-trend-svg" viewBox="0 0 360 120" style="width:100%;height:120px;margin-top:8px"></svg>
+              <div id="home-prices" style="margin-top:6px"></div>
+            </div>
+
+            <div class="card interactive">
+              <div class="row sp">
+                <b data-t="proactive_calls">AI Proactive Voice Alerts</b>
+                <button class="btn sm y" onclick="triggerProactive()">Trigger Call</button>
+              </div>
+              <div id="home-calls" style="margin-top:10px;display:grid;gap:8px"></div>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top:16px">
+            <div class="card">
+              <b data-t="announcements">Village Announcements</b>
+              <div id="home-announcements" style="margin-top:10px;display:grid;gap:8px"></div>
+              <div id="home-nearby" style="margin-top:10px"></div>
+            </div>
+
+            <div class="card">
+              <div class="row sp wrap">
+                <b data-t="schemes">Farmer Benefit Schemes</b>
+                <div class="row" style="font-size:12px">
+                  <span><b id="home-acres-lbl">3.5</b> ac</span>
+                  <input type="range" id="home-acres" min="0.5" max="10" step="0.5" value="3.5" oninput="loadSchemes()">
+                </div>
+              </div>
+              <div id="home-schemes" style="margin-top:10px;display:grid;gap:8px"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MARKETPLACE -->
+        <section id="sec-market" class="page-sec">
+          <div class="row sp wrap" style="margin-bottom:14px">
+            <div>
+              <h2 data-t="nav_market">Marketplace</h2>
+              <p class="m">Freshly harvested produce directly from verified villages.</p>
+            </div>
+            <button class="btn" onclick="openAddProductModal()"><span class="ic-slot" data-ic="leaf"></span> <span data-t="add_harvest">Add Product</span></button>
+          </div>
+
+          <div class="card" style="margin-bottom:16px">
+            <div class="grid-4" style="gap:10px">
+              <input class="qi" id="mkt-q" placeholder="Search crop or farmer..." oninput="debouncedMarketSearch()">
+              <select class="qi" id="mkt-cat" onchange="loadMarketplace(1)">
+                <option value="all">All Categories</option>
+                <option value="Vegetables">Vegetables</option>
+                <option value="Spices">Spices</option>
+                <option value="Fruits">Fruits</option>
+                <option value="Grains">Grains</option>
+              </select>
+              <select class="qi" id="mkt-dist" onchange="loadMarketplace(1)">
+                <option value="all">All Districts</option>
+                <option value="Coimbatore">Coimbatore</option>
+                <option value="Erode">Erode</option>
+                <option value="Dindigul">Dindigul</option>
+                <option value="Nashik">Nashik</option>
+                <option value="Guntur">Guntur</option>
+                <option value="Ludhiana">Ludhiana</option>
+              </select>
+              <select class="qi" id="mkt-sort" onchange="loadMarketplace(1)">
+                <option value="newest">Sort: Freshly Listed</option>
+                <option value="price_asc">Price: Low to High</option>
+                <option value="price_desc">Price: High to Low</option>
+                <option value="rating">Highest Trust Score</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="market-grid" class="grid-3"></div>
+          <div class="row sp" style="margin-top:16px;padding-right:160px" id="market-pager"></div>
+        </section>
+
+        <!-- ORDERS, AGGREGATION & ESCROW -->
+        <section id="sec-orders" class="page-sec">
+          <h2 data-t="nav_orders">Orders & Escrow</h2>
+          <p class="m" style="margin-bottom:14px">AI Smart Order Aggregation, Fair Price Negotiation, Escrow Milestones & Invoices.</p>
+
+          <div class="grid-2">
+            <div class="card interactive">
+              <b>AI Bulk Order Aggregator</b>
+              <p class="m" style="margin-top:4px">Combines nearby farms automatically by distance & Trust Score.</p>
+              <div class="row" style="margin-top:10px">
+                <select class="qi" id="agg-crop">
+                  <option value="Tomato">Tomato</option>
+                  <option value="Onion">Onion</option>
+                  <option value="Turmeric">Turmeric</option>
+                  <option value="Chili">Chili</option>
+                  <option value="Banana">Banana</option>
+                </select>
+                <input class="qi" id="agg-qty" type="number" value="500" min="50" step="50" style="width:110px">
+                <button class="btn sm" onclick="runAggregator()">Match</button>
+              </div>
+              <div id="agg-output" style="margin-top:10px"></div>
+            </div>
+
+            <div class="card interactive">
+              <b>AI Fair Price Negotiation</b>
+              <p class="m" style="margin-top:4px">Transparent AGMARKNET range prevents unfair undercutting.</p>
+              <div class="row sp" style="margin-top:10px">
+                <span class="m">Offer Price (₹/kg):</span>
+                <b id="neg-price-lbl" style="font-size:22px;color:var(--primary)">₹24.0</b>
+              </div>
+              <input type="range" id="neg-slider" min="10" max="45" step="0.5" value="24" style="width:100%;margin:8px 0;accent-color:var(--primary)" oninput="evalNegotiation(this.value)">
+              <div id="neg-output"></div>
+            </div>
+          </div>
+
+          <h3 style="margin:20px 0 10px">Order Journey & Invoices</h3>
+          <div id="orders-container" style="display:grid;gap:12px"></div>
+
+          <h3 style="margin:20px 0 10px">Escrow & Payment Ledger</h3>
+          <div id="payments-container" class="grid-2"></div>
+        </section>
+
+        <!-- REALTIME CHAT -->
+        <section id="sec-chat" class="page-sec">
+          <h2 data-t="nav_chat">Farmer ↔ Buyer</h2>
+          <p class="m" style="margin-bottom:14px">Direct trust-building communication with typing indicators, seen status, and photo sharing.</p>
+          <div class="chat-layout">
+            <div class="card">
+              <b>Contacts</b>
+              <div id="chat-peers" style="margin-top:10px;display:grid;gap:8px"></div>
+            </div>
+            <div class="card" style="display:flex;flex-direction:column;gap:10px">
+              <div class="row sp">
+                <b id="chat-active-peer">Select a conversation</b>
+                <span class="m" id="chat-typing" style="color:var(--primary)"></span>
+              </div>
+              <div class="chat-msgs" id="chat-messages"></div>
+              <div class="row" style="gap:8px">
+                <label class="btn alt sm" style="cursor:pointer" title="Share photo">
+                  📷
+                  <input type="file" id="chat-img-in" accept="image/*" class="hide" onchange="sendChatImage(this.files[0])">
+                </label>
+                <input class="qi" id="chat-input" placeholder="Write a message..." oninput="sendTypingSignal()" onkeydown="if(event.key==='Enter')sendChatText()">
+                <button class="btn sm" onclick="sendChatText()">Send</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- LIVING THULIR AI & CROP DOCTOR -->
+        <section id="sec-ai" class="page-sec">
+          <h2 data-t="nav_ai">Thulir AI & Crop Doctor</h2>
+          <div class="grid-2" style="margin-top:14px">
+            <div class="card" style="display:flex;flex-direction:column;gap:10px">
+              <div class="row sp">
+                <div class="row" style="gap:10px">
+                  <div id="thulir-stage"></div>
+                  <div>
+                    <b data-t="thulir">துளிர் AI</b>
+                    <div class="m" id="thulir-mood-label">Living Leaf Companion · Idle</div>
+                  </div>
+                </div>
+                <select class="qi" id="ai-lang" style="width:130px;padding:6px 10px;font-size:12px" onchange="syncThulirLang(this.value)"></select>
+              </div>
+              <div class="chips">
+                <button class="chip" onclick="askAi('What is today tomato price?')">Mandi Advice</button>
+                <button class="chip" onclick="askAi('Suggest fertilizer for tomato')">Fertilizer</button>
+                <button class="chip" onclick="askAi('Give organic farming tips')">Organic Tips</button>
+                <button class="chip" onclick="askAi('Recommend best crop for red soil')">Crop Advice</button>
+              </div>
+              <div class="chat-msgs" id="ai-chat-box" style="height:240px"></div>
+              <div class="row" style="gap:8px">
+                <button class="btn alt sm" onclick="voiceAskAi()" title="Voice Input">🎙️</button>
+                <input class="qi" id="ai-input" placeholder="Speak or ask Thulir AI..." onkeydown="if(event.key==='Enter')askAi()">
+                <button class="btn sm" onclick="askAi()">Ask</button>
+              </div>
+            </div>
+
+            <div class="card" style="display:flex;flex-direction:column;gap:10px">
+              <div class="row sp">
+                <div>
+                  <b>Plant Leaf Vision & Symptom Doctor</b>
+                  <p class="m">Upload a leaf photo or test instant CV pathology.</p>
+                </div>
+                <div id="doc-art-slot"></div>
+              </div>
+              <label class="card" style="border:2px dashed var(--accent);text-align:center;cursor:pointer;box-shadow:none;background:var(--bg)">
+                <span class="m">Upload crop leaf photo for AI diagnosis</span>
+                <input type="file" accept="image/*" class="hide" onchange="analyzeDiseaseFile(this.files[0])">
+              </label>
+              <div class="chips">
+                <button class="chip" onclick="testSampleLeaf('early_blight')">Sample: Early Blight</button>
+                <button class="chip" onclick="testSampleLeaf('chlorosis')">Sample: Leaf Curl</button>
+                <button class="chip" onclick="testSampleLeaf('healthy')">Sample: Healthy</button>
+              </div>
+              <div class="row" style="gap:8px">
+                <input class="qi" id="dx-voice-in" placeholder="Describe leaf spots or yellowing...">
+                <button class="btn sm" onclick="analyzeDiseaseVoice()">Diagnose</button>
+              </div>
+              <div id="dx-result" class="hide card" style="background:var(--soft);box-shadow:none"></div>
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:16px">
+            <div class="row sp wrap">
+              <b>7-Day Market Price Forecast</b>
+              <div class="chips" id="forecast-crops">
+                <button class="chip on" onclick="loadForecast('Tomato', this)">Tomato</button>
+                <button class="chip" onclick="loadForecast('Onion', this)">Onion</button>
+                <button class="chip" onclick="loadForecast('Turmeric', this)">Turmeric</button>
+                <button class="chip" onclick="loadForecast('Chili', this)">Chili</button>
+                <button class="chip" onclick="loadForecast('Banana', this)">Banana</button>
+              </div>
+            </div>
+            <svg id="forecast-svg" viewBox="0 0 640 200" style="width:100%;max-height:220px;margin-top:8px"></svg>
+            <div id="forecast-adv" class="m" style="margin-top:8px"></div>
+          </div>
+        </section>
+
+        <!-- VILLAGE MAP -->
+        <section id="sec-map" class="page-sec">
+          <h2 data-t="nav_map">Village Map</h2>
+          <p class="m" style="margin-bottom:14px">Live coordinates of nearby farms and verified institutional buyers.</p>
+          <div class="card" id="map-panel"></div>
+        </section>
+
+        <!-- PROFILE & SETTINGS -->
+        <section id="sec-profile" class="page-sec">
+          <div class="grid-2">
+            <div class="card">
+              <div class="row sp">
+                <b>Editable Farm & Account Profile</b>
+                <span class="pill" id="prof-role-badge">FARMER</span>
+              </div>
+              <div class="row" style="margin:14px 0;gap:14px">
+                <img id="prof-avatar" src="" alt="Profile Photo" style="width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--soft);border:2px solid var(--primary)">
+                <div>
+                  <label class="btn alt sm" style="cursor:pointer">
+                    Upload Photo
+                    <input type="file" accept="image/*" class="hide" onchange="uploadProfilePhoto(this.files[0])">
+                  </label>
+                  <div class="m" style="margin-top:4px;font-size:11px">Persisted to database</div>
+                </div>
+              </div>
+
+              <form style="display:grid;gap:10px" onsubmit="return saveProfile(event)">
+                <div class="grid-2" style="gap:8px">
+                  <div><label class="m">Full Name</label><input class="qi" id="prof-name" required></div>
+                  <div><label class="m">Phone</label><input class="qi" id="prof-phone" disabled></div>
+                </div>
+                <div class="grid-2" style="gap:8px">
+                  <div><label class="m">Email</label><input class="qi" id="prof-email" type="email"></div>
+                  <div><label class="m">Village</label><input class="qi" id="prof-village"></div>
+                </div>
+                <div class="grid-2" style="gap:8px">
+                  <div><label class="m">District</label><input class="qi" id="prof-district"></div>
+                  <div><label class="m">State</label><input class="qi" id="prof-state"></div>
+                </div>
+                <div class="grid-2" style="gap:8px">
+                  <div><label class="m">Farm Size (Acres)</label><input class="qi" id="prof-acres" type="number" step="0.5"></div>
+                  <div><label class="m">Experience (Years)</label><input class="qi" id="prof-exp" type="number"></div>
+                </div>
+                <div><label class="m">Crop Details</label><input class="qi" id="prof-crops"></div>
+                <div><label class="m">Languages (comma separated)</label><input class="qi" id="prof-langs"></div>
+                <p id="prof-msg" class="m" style="color:var(--primary)"></p>
+                <button type="submit" class="btn">Save Profile</button>
+              </form>
+            </div>
+
+            <div class="card" style="display:flex;flex-direction:column;gap:12px">
+              <b>Preferences & Integrations</b>
+              <label class="row sp card" style="box-shadow:none;cursor:pointer">
+                <span>Night Sky / Dark Mode</span>
+                <input type="checkbox" id="set-dark" onchange="toggleTheme(this.checked)">
+              </label>
+              <label class="row sp card" style="box-shadow:none;cursor:pointer">
+                <span>Enable Alerts & Notifications</span>
+                <input type="checkbox" id="set-notif" checked onchange="saveSettingsPrefs()">
+              </label>
+              <label class="row sp card" style="box-shadow:none;cursor:pointer">
+                <span>Public Farmer Trust Profile</span>
+                <input type="checkbox" id="set-priv" checked onchange="saveSettingsPrefs()">
+              </label>
+
+              <div class="card" style="background:var(--soft);box-shadow:none">
+                <b style="font-size:13px">Live Infrastructure Status</b>
+                <div id="sys-status" class="m" style="margin-top:6px;font-size:12px;line-height:1.7"></div>
+              </div>
+
+              <button class="btn danger" onclick="logout()">Log Out & Clear Session</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ADMIN CONSOLE: ROLE MANAGEMENT, AUDIT LOGS & ERROR MONITOR -->
+        <section id="sec-admin" class="page-sec">
+          <h2 data-t="nav_admin">Admin & Audit</h2>
+          <p class="m" style="margin-bottom:14px">Live platform audit logs, user role management, runtime error monitoring, and DB status.</p>
+          <div class="grid-4" id="admin-kpis" style="margin-bottom:16px"></div>
+          <div class="grid-2">
+            <div class="card">
+              <b>Role Management</b>
+              <div id="admin-users" style="margin-top:10px;display:grid;gap:8px"></div>
+            </div>
+            <div class="card">
+              <b>Security & Operational Audit Logs</b>
+              <div id="admin-audits" style="margin-top:10px;display:grid;gap:8px;max-height:360px;overflow-y:auto"></div>
+            </div>
+          </div>
+          <div class="card" style="margin-top:16px">
+            <b>Runtime Error Monitor</b>
+            <div id="admin-errors" style="margin-top:10px"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Mobile Navigation">
+      <button class="on" data-nav="home" onclick="navTo('home')"><span class="ic-slot" data-ic="village"></span><span>Home</span></button>
+      <button data-nav="market" onclick="navTo('market')"><span class="ic-slot" data-ic="market"></span><span>Market</span></button>
+      <button data-nav="orders" onclick="navTo('orders')"><span class="ic-slot" data-ic="truck"></span><span>Orders</span></button>
+      <button data-nav="chat" onclick="navTo('chat')"><span class="ic-slot" data-ic="buyer"></span><span>Chat</span></button>
+      <button data-nav="ai" onclick="navTo('ai')"><span class="ic-slot" data-ic="leaf"></span><span>Thulir</span></button>
+      <button data-nav="profile" onclick="navTo('profile')"><span class="ic-slot" data-ic="farmer"></span><span>Profile</span></button>
+    </nav>
+
+    <!-- Floating Living Thulir AI Companion -->
+    <button id="fab-thulir" onclick="navTo('ai');voiceAskAi()" aria-label="Talk to Thulir AI">
+      <span id="fab-thulir-char"></span>
+      <span data-t="thulir">துளிர் AI</span>
+    </button>
+  </div>
+
+  <!-- MODALS -->
+  <div id="modal-root" class="modal-bg hide" role="dialog" aria-modal="true" onclick="if(event.target===this)closeModal()">
+    <div class="modal-card" id="modal-body"></div>
+  </div>
+
+  <script src="qr.js?v=5"></script>
+  <script src="i18n.js?v=5"></script>
+  <script src="illustrations.js?v=5"></script>
+  <script src="app.js?v=5"></script>
+  <script src="modules.js?v=5"></script>
+</body>
+</html>

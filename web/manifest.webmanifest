@@ -1,0 +1,16 @@
+{
+  "name": "Uzhavan Link — Nature AgriOS",
+  "short_name": "Uzhavan Link",
+  "description": "AI-Powered Voice-First Agricultural Operating System for Indian Farmers",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2E7D32",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
